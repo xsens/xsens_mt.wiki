@@ -1,1 +1,1 @@
-Welcome to the xsens_mt wiki!
+The xsens_mt kernel module is a basic module, that allows access to Xsens MkIV devices as if they were connected to a classic serial port. We intend to contribute this code to the mainline kernel, but for now we make it available here.
