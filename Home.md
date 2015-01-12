@@ -18,5 +18,11 @@ If you aren't in the correct group, you can add yourself to it by using your dis
 
 Be sure to replace dialout with the actual group name if it is different.
 
+Alternatively, put the following rule into /etc/udev/rules.d/99-xsens.rules
+
+    SUBSYSTEM=="tty", ATTRS{idVendor}=="2639", ACTION=="add", GROUP="$GROUP", MODE="0660"
+
+Change $GROUP into your desired group (e.g. adm, plugdev, or usb).
+
 ### The device is inaccessible for a while after plugging it in
 When having problems with the device being busy the first 20 seconds after plugin, purge the modemmanager application. 
